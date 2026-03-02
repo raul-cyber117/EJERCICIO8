@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Informatica</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Encabezado principal de la tienda -->
+  <header class="site-header">
+    <h1>Tienda Informatica</h1>
+    <p>Encuentra componentes y accesorios para tu setup</p>
+  </header>
+
+  <!-- Zona de controles: tema claro/oscuro y contador del carrito -->
+  <section class="controls">
+    <button id="theme-toggle" class="theme-btn" aria-label="Cambiar tema">
+      Cambiar a modo oscuro
+    </button>
+    <div class="cart-status" aria-live="polite">
+      Carrito: <span id="cart-count">0</span> productos
+    </div>
+  </section>
+
+  <!-- Rejilla de productos con imagen, nombre, precio y boton de carrito -->
+  <main class="product-grid">
+    <article class="product-card">
+      <img src="https://picsum.photos/seed/laptop-gamer/420/260" alt="Laptop gamer">
+      <h2>Laptop Gamer 15"</h2>
+      <p class="price">$1,199.99</p>
+      <button class="add-to-cart">Agregar al carrito</button>
+    </article>
+
+    <article class="product-card">
+      <img src="https://picsum.photos/seed/teclado-mecanico/420/260" alt="Teclado mecanico RGB">
+      <h2>Teclado Mecanico RGB</h2>
+      <p class="price">$89.99</p>
+      <button class="add-to-cart">Agregar al carrito</button>
+    </article>
+
+    <article class="product-card">
+      <img src="https://picsum.photos/seed/mouse-gaming/420/260" alt="Mouse gamer">
+      <h2>Mouse Gamer Pro</h2>
+      <p class="price">$49.99</p>
+      <button class="add-to-cart">Agregar al carrito</button>
+    </article>
+
+    <article class="product-card">
+      <img src="https://picsum.photos/seed/monitor-27/420/260" alt="Monitor 27 pulgadas">
+      <h2>Monitor 27" Full HD</h2>
+      <p class="price">$229.99</p>
+      <button class="add-to-cart">Agregar al carrito</button>
+    </article>
+
+    <article class="product-card">
+      <img src="https://picsum.photos/seed/ssd-nvme/420/260" alt="Disco SSD NVMe">
+      <h2>SSD NVMe 1TB</h2>
+      <p class="price">$109.99</p>
+      <button class="add-to-cart">Agregar al carrito</button>
+    </article>
+
+    <article class="product-card">
+      <img src="https://picsum.photos/seed/audifonos/420/260" alt="Audifonos con microfono">
+      <h2>Audifonos con Microfono</h2>
+      <p class="price">$69.99</p>
+      <button class="add-to-cart">Agregar al carrito</button>
+    </article>
+  </main>
+
+  <!-- Pie de pagina simple -->
+  <footer class="site-footer">
+    <p>(c) 2026 Tienda Informatica</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
