@@ -7,72 +7,140 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Encabezado principal de la tienda -->
   <header class="site-header">
     <h1>Tienda Informatica</h1>
     <p>Encuentra componentes y accesorios para tu setup</p>
   </header>
 
-  <!-- Zona de controles: tema claro/oscuro y contador del carrito -->
   <section class="controls">
     <button id="theme-toggle" class="theme-btn" aria-label="Cambiar tema">
       Cambiar a modo oscuro
     </button>
+    <label class="currency-switch" for="currency-select">
+      Moneda:
+      <select id="currency-select">
+        <option value="GTQ">GTQ (Quetzales)</option>
+        <option value="USD">USD (Dolares)</option>
+      </select>
+    </label>
     <div class="cart-status" aria-live="polite">
       Carrito: <span id="cart-count">0</span> productos
     </div>
   </section>
 
-  <!-- Rejilla de productos con imagen, nombre, precio y boton de carrito -->
   <main class="product-grid">
-    <article class="product-card">
+    <article class="product-card" data-id="laptop-gamer" data-name="Laptop Gamer 15&quot;" data-price-gtq="8999">
       <img src="https://picsum.photos/seed/laptop-gamer/420/260" alt="Laptop gamer">
       <h2>Laptop Gamer 15"</h2>
-      <p class="price">$1,199.99</p>
-      <button class="add-to-cart">Agregar al carrito</button>
+      <p class="price"></p>
+      <button class="add-to-cart" type="button">Agregar al carrito</button>
     </article>
 
-    <article class="product-card">
+    <article class="product-card" data-id="teclado-mecanico-rgb" data-name="Teclado Mecanico RGB" data-price-gtq="649">
       <img src="https://picsum.photos/seed/teclado-mecanico/420/260" alt="Teclado mecanico RGB">
       <h2>Teclado Mecanico RGB</h2>
-      <p class="price">$89.99</p>
-      <button class="add-to-cart">Agregar al carrito</button>
+      <p class="price"></p>
+      <button class="add-to-cart" type="button">Agregar al carrito</button>
     </article>
 
-    <article class="product-card">
+    <article class="product-card" data-id="mouse-gamer-pro" data-name="Mouse Gamer Pro" data-price-gtq="289">
       <img src="https://picsum.photos/seed/mouse-gaming/420/260" alt="Mouse gamer">
       <h2>Mouse Gamer Pro</h2>
-      <p class="price">$49.99</p>
-      <button class="add-to-cart">Agregar al carrito</button>
+      <p class="price"></p>
+      <button class="add-to-cart" type="button">Agregar al carrito</button>
     </article>
 
-    <article class="product-card">
+    <article class="product-card" data-id="monitor-27-fhd" data-name="Monitor 27&quot; Full HD" data-price-gtq="1849">
       <img src="https://picsum.photos/seed/monitor-27/420/260" alt="Monitor 27 pulgadas">
       <h2>Monitor 27" Full HD</h2>
-      <p class="price">$229.99</p>
-      <button class="add-to-cart">Agregar al carrito</button>
+      <p class="price"></p>
+      <button class="add-to-cart" type="button">Agregar al carrito</button>
     </article>
 
-    <article class="product-card">
+    <article class="product-card" data-id="ssd-nvme-1tb" data-name="SSD NVMe 1TB" data-price-gtq="919">
       <img src="https://picsum.photos/seed/ssd-nvme/420/260" alt="Disco SSD NVMe">
       <h2>SSD NVMe 1TB</h2>
-      <p class="price">$109.99</p>
-      <button class="add-to-cart">Agregar al carrito</button>
+      <p class="price"></p>
+      <button class="add-to-cart" type="button">Agregar al carrito</button>
     </article>
 
-    <article class="product-card">
+    <article class="product-card" data-id="audifonos-microfono" data-name="Audifonos con Microfono" data-price-gtq="449">
       <img src="https://picsum.photos/seed/audifonos/420/260" alt="Audifonos con microfono">
       <h2>Audifonos con Microfono</h2>
-      <p class="price">$69.99</p>
-      <button class="add-to-cart">Agregar al carrito</button>
+      <p class="price"></p>
+      <button class="add-to-cart" type="button">Agregar al carrito</button>
     </article>
   </main>
 
-  <!-- Pie de pagina simple -->
+  <section class="checkout-layout">
+    <article class="cart-panel">
+      <h2>Tu carrito</h2>
+      <ul id="cart-items" class="cart-list"></ul>
+      <p id="empty-cart-message" class="muted-text">No hay productos en el carrito.</p>
+      <p class="total-line">Total a pagar: <strong id="cart-total">Q0.00</strong></p>
+      <div class="panel-actions">
+        <button id="clear-cart-btn" class="secondary-btn" type="button">Vaciar carrito</button>
+      </div>
+    </article>
+
+    <article class="payment-panel">
+      <h2>Pago</h2>
+      <form id="payment-form" class="payment-form" novalidate>
+        <label class="field">
+          <span>Nombre del cliente</span>
+          <input id="customer-name" name="customerName" type="text" placeholder="Nombre completo" required>
+        </label>
+
+        <label class="field">
+          <span>Metodo de pago</span>
+          <select id="payment-method" name="paymentMethod" required>
+            <option value="">Selecciona una opcion</option>
+            <option value="cash">Efectivo</option>
+            <option value="card">Tarjeta</option>
+            <option value="transfer">Transferencia</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Monto entregado</span>
+          <input id="amount-paid" name="amountPaid" type="number" min="0" step="0.01" placeholder="0.00" required>
+        </label>
+
+        <label class="field method-only method-card">
+          <span>Numero de tarjeta</span>
+          <input id="card-number" name="cardNumber" type="text" inputmode="numeric" placeholder="16 digitos">
+        </label>
+
+        <div class="two-col method-only method-card">
+          <label class="field">
+            <span>CVV</span>
+            <input id="card-cvv" name="cardCvv" type="text" inputmode="numeric" placeholder="3 o 4 digitos">
+          </label>
+          <label class="field">
+            <span>Vencimiento</span>
+            <input id="card-expiry" name="cardExpiry" type="month">
+          </label>
+        </div>
+
+        <label class="field method-only method-transfer">
+          <span>Referencia de transferencia</span>
+          <input id="transfer-reference" name="transferReference" type="text" placeholder="Codigo de referencia">
+        </label>
+
+        <div class="panel-actions">
+          <button id="pay-btn" class="theme-btn" type="submit">Validar pago</button>
+          <button id="receipt-btn" class="secondary-btn" type="button" disabled>Generar recibo PDF</button>
+        </div>
+        <p id="payment-message" class="payment-message" aria-live="polite"></p>
+      </form>
+    </article>
+  </section>
+
   <footer class="site-footer">
     <p>(c) 2026 Tienda Informatica</p>
   </footer>
 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
