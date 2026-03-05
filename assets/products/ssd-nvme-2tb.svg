@@ -1,0 +1,27 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title>SSD NVMe 2TB</title>
+  <desc>Ilustracion del producto SSD NVMe 2TB</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#102A43" />
+      <stop offset="100%" stop-color="#1E4D7A" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.15" r="0.8">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)" />
+  <rect width="640" height="420" fill="url(#glow)" />
+  <g fill="none" stroke="#7EE0FF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="120" y="188" width="400" height="88" rx="14" />
+    <rect x="156" y="206" width="70" height="50" rx="8" />
+    <rect x="242" y="206" width="70" height="50" rx="8" />
+    <rect x="328" y="206" width="70" height="50" rx="8" />
+    <rect x="414" y="206" width="70" height="50" rx="8" />
+    <line x1="120" y1="232" x2="92" y2="232" />
+    <line x1="520" y1="232" x2="548" y2="232" />
+  </g>
+  <rect x="42" y="342" width="556" height="48" rx="12" fill="#0B1E33" fill-opacity="0.72" />
+  <text x="320" y="374" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#EAF7FF">SSD NVMe 2TB</text>
+</svg>

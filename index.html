@@ -3,13 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tienda Informatica</title>
+  <title>TechZone | Tienda Tecnologica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
-    <h1>Tienda Informatica</h1>
-    <p>Encuentra componentes y accesorios para tu setup</p>
+    <div class="brand-wrap">
+      <p class="brand-tag">Tech Store 2026</p>
+      <h1>TechZone</h1>
+      <p class="brand-slogan">Tu ecosistema digital, optimizado para rendimiento real.</p>
+    </div>
   </header>
 
   <section class="controls">
@@ -28,48 +34,253 @@
     </div>
   </section>
 
-  <main class="product-grid">
-    <article class="product-card" data-id="laptop-gamer" data-name="Laptop Gamer 15&quot;" data-price-gtq="8999">
-      <img src="https://picsum.photos/seed/laptop-gamer/420/260" alt="Laptop gamer">
-      <h2>Laptop Gamer 15"</h2>
-      <p class="price"></p>
-      <button class="add-to-cart" type="button">Agregar al carrito</button>
-    </article>
+  <main class="catalog-section">
+    <section class="section-head">
+      <h2>Catalogo Premium de Tecnologia</h2>
+      <p>Equipos y accesorios seleccionados para gaming, productividad y creacion de contenido.</p>
+    </section>
 
-    <article class="product-card" data-id="teclado-mecanico-rgb" data-name="Teclado Mecanico RGB" data-price-gtq="649">
-      <img src="https://picsum.photos/seed/teclado-mecanico/420/260" alt="Teclado mecanico RGB">
-      <h2>Teclado Mecanico RGB</h2>
-      <p class="price"></p>
-      <button class="add-to-cart" type="button">Agregar al carrito</button>
-    </article>
+    <section class="product-grid">
+      <article class="product-card" data-id="laptop-gamer-x15" data-name="Laptop Gamer X15" data-price-gtq="9499">
+        <img src="assets/products/laptop-gamer-x15.jpg" alt="Laptop gamer de alto rendimiento">
+        <div class="product-content">
+          <span class="product-type">Gaming</span>
+          <h3>Laptop Gamer X15</h3>
+          <ul class="spec-list">
+            <li>Ryzen 7 + RTX 4060</li>
+            <li>16GB DDR5 / SSD 1TB</li>
+            <li>Pantalla 15.6" 165Hz</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
 
-    <article class="product-card" data-id="mouse-gamer-pro" data-name="Mouse Gamer Pro" data-price-gtq="289">
-      <img src="https://picsum.photos/seed/mouse-gaming/420/260" alt="Mouse gamer">
-      <h2>Mouse Gamer Pro</h2>
-      <p class="price"></p>
-      <button class="add-to-cart" type="button">Agregar al carrito</button>
-    </article>
+      <article class="product-card" data-id="pc-creator-i7" data-name="PC Creator i7" data-price-gtq="11299">
+        <img src="assets/products/pc-creator-i7.jpg" alt="Computadora de escritorio para creacion">
+        <div class="product-content">
+          <span class="product-type">Workstation</span>
+          <h3>PC Creator i7</h3>
+          <ul class="spec-list">
+            <li>Intel i7 14700F</li>
+            <li>32GB RAM / SSD 2TB</li>
+            <li>GPU RTX 4070 Super</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
 
-    <article class="product-card" data-id="monitor-27-fhd" data-name="Monitor 27&quot; Full HD" data-price-gtq="1849">
-      <img src="https://picsum.photos/seed/monitor-27/420/260" alt="Monitor 27 pulgadas">
-      <h2>Monitor 27" Full HD</h2>
-      <p class="price"></p>
-      <button class="add-to-cart" type="button">Agregar al carrito</button>
-    </article>
+      <article class="product-card" data-id="monitor-qhd-27" data-name="Monitor QHD 27 pulgadas" data-price-gtq="2299">
+        <img src="assets/products/monitor-qhd-27.jpg" alt="Monitor QHD de 27 pulgadas">
+        <div class="product-content">
+          <span class="product-type">Display</span>
+          <h3>Monitor QHD 27"</h3>
+          <ul class="spec-list">
+            <li>Resolucion 2560x1440</li>
+            <li>Panel IPS 165Hz</li>
+            <li>HDR y FreeSync</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
 
-    <article class="product-card" data-id="ssd-nvme-1tb" data-name="SSD NVMe 1TB" data-price-gtq="919">
-      <img src="https://picsum.photos/seed/ssd-nvme/420/260" alt="Disco SSD NVMe">
-      <h2>SSD NVMe 1TB</h2>
-      <p class="price"></p>
-      <button class="add-to-cart" type="button">Agregar al carrito</button>
-    </article>
+      <article class="product-card" data-id="teclado-tkl-rgb" data-name="Teclado Mecanico TKL RGB" data-price-gtq="699">
+        <img src="assets/products/teclado-tkl-rgb.jpg" alt="Teclado mecanico RGB formato TKL">
+        <div class="product-content">
+          <span class="product-type">Periferico</span>
+          <h3>Teclado Mecanico TKL</h3>
+          <ul class="spec-list">
+            <li>Switches Red hot swap</li>
+            <li>Iluminacion RGB por tecla</li>
+            <li>Chasis aluminio</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
 
-    <article class="product-card" data-id="audifonos-microfono" data-name="Audifonos con Microfono" data-price-gtq="449">
-      <img src="https://picsum.photos/seed/audifonos/420/260" alt="Audifonos con microfono">
-      <h2>Audifonos con Microfono</h2>
-      <p class="price"></p>
-      <button class="add-to-cart" type="button">Agregar al carrito</button>
-    </article>
+      <article class="product-card" data-id="mouse-ultra-pro" data-name="Mouse Gamer Ultra Pro" data-price-gtq="339">
+        <img src="assets/products/mouse-ultra-pro.jpg" alt="Mouse gamer ergonomico con RGB">
+        <div class="product-content">
+          <span class="product-type">Periferico</span>
+          <h3>Mouse Ultra Pro</h3>
+          <ul class="spec-list">
+            <li>Sensor 26,000 DPI</li>
+            <li>8 botones programables</li>
+            <li>Peso ultraligero 58g</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="headset-71-pro" data-name="Headset 7.1 Pro" data-price-gtq="559">
+        <img src="assets/products/headset-71-pro.jpg" alt="Audifonos gamer con microfono">
+        <div class="product-content">
+          <span class="product-type">Audio</span>
+          <h3>Headset 7.1 Pro</h3>
+          <ul class="spec-list">
+            <li>Sonido envolvente 7.1</li>
+            <li>Microfono con cancelacion</li>
+            <li>Drivers neodimio 50mm</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="ssd-nvme-2tb" data-name="SSD NVMe 2TB" data-price-gtq="1499">
+        <img src="assets/products/ssd-nvme-2tb.jpg" alt="Unidad SSD NVMe de 2TB">
+        <div class="product-content">
+          <span class="product-type">Almacenamiento</span>
+          <h3>SSD NVMe 2TB</h3>
+          <ul class="spec-list">
+            <li>Velocidad 7000 MB/s</li>
+            <li>Interfaz PCIe 4.0</li>
+            <li>Controlador de baja latencia</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="ram-ddr5-32" data-name="Memoria RAM DDR5 32GB" data-price-gtq="1099">
+        <img src="assets/products/ram-ddr5-32.jpg" alt="Modulos de memoria RAM DDR5">
+        <div class="product-content">
+          <span class="product-type">Memoria</span>
+          <h3>RAM DDR5 32GB Kit</h3>
+          <ul class="spec-list">
+            <li>2x16GB 6000MHz</li>
+            <li>Latencia CL32</li>
+            <li>Disipador aluminio</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="gpu-rtx-4070" data-name="Tarjeta Grafica RTX 4070" data-price-gtq="6299">
+        <img src="assets/products/gpu-rtx-4070.jpg" alt="Tarjeta grafica dedicada de alto rendimiento">
+        <div class="product-content">
+          <span class="product-type">GPU</span>
+          <h3>GPU RTX 4070</h3>
+          <ul class="spec-list">
+            <li>12GB GDDR6X</li>
+            <li>DLSS y Ray Tracing</li>
+            <li>Triple ventilador</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="router-ax5400" data-name="Router WiFi 6 AX5400" data-price-gtq="1199">
+        <img src="assets/products/router-ax5400.jpg" alt="Router WiFi 6 para alta velocidad">
+        <div class="product-content">
+          <span class="product-type">Redes</span>
+          <h3>Router WiFi 6 AX5400</h3>
+          <ul class="spec-list">
+            <li>Doble banda 5GHz/2.4GHz</li>
+            <li>OFDMA y MU-MIMO</li>
+            <li>Cobertura hasta 300m2</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="webcam-2k-pro" data-name="Webcam 2K Pro" data-price-gtq="479">
+        <img src="assets/products/webcam-2k-pro.jpg" alt="Webcam profesional para streaming y videollamadas">
+        <div class="product-content">
+          <span class="product-type">Streaming</span>
+          <h3>Webcam 2K Pro</h3>
+          <ul class="spec-list">
+            <li>Resolucion 2K 60FPS</li>
+            <li>Autoenfoque con IA</li>
+            <li>Microfonos duales</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="silla-gamer-ergo" data-name="Silla Gamer Ergonomica" data-price-gtq="1899">
+        <img src="assets/products/silla-gamer-ergo.jpg" alt="Silla gamer ergonomica con soporte lumbar">
+        <div class="product-content">
+          <span class="product-type">Setup</span>
+          <h3>Silla Gamer Ergonomica</h3>
+          <ul class="spec-list">
+            <li>Reclinacion 180 grados</li>
+            <li>Soporte lumbar 4D</li>
+            <li>Base metalica reforzada</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="tablet-pro-12" data-name="Tablet Pro 12" data-price-gtq="3899">
+        <img src="assets/products/tablet-pro-12.jpg" alt="Tablet premium de 12 pulgadas para diseno y productividad">
+        <div class="product-content">
+          <span class="product-type">Movilidad</span>
+          <h3>Tablet Pro 12</h3>
+          <ul class="spec-list">
+            <li>Pantalla 12.4 pulgadas 120Hz</li>
+            <li>256GB de almacenamiento</li>
+            <li>Compatible con lapiz digital</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="smartwatch-fit-x" data-name="Smartwatch Fit X" data-price-gtq="899">
+        <img src="assets/products/smartwatch-fit-x.jpg" alt="Reloj inteligente para deporte y salud">
+        <div class="product-content">
+          <span class="product-type">Wearable</span>
+          <h3>Smartwatch Fit X</h3>
+          <ul class="spec-list">
+            <li>Monitoreo cardiaco y sueno</li>
+            <li>Resistencia al agua 5ATM</li>
+            <li>Bateria de hasta 10 dias</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="microfono-usb-stream" data-name="Microfono USB Stream" data-price-gtq="749">
+        <img src="assets/products/microfono-usb-stream.jpg" alt="Microfono USB para streaming y podcast">
+        <div class="product-content">
+          <span class="product-type">Audio</span>
+          <h3>Microfono USB Stream</h3>
+          <ul class="spec-list">
+            <li>Patron cardioide profesional</li>
+            <li>Filtro antipop integrado</li>
+            <li>Conexion USB-C plug and play</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="impresora-3d-neo" data-name="Impresora 3D Neo" data-price-gtq="4599">
+        <img src="assets/products/impresora-3d-neo.jpg" alt="Impresora 3D de escritorio para prototipado">
+        <div class="product-content">
+          <span class="product-type">Maker</span>
+          <h3>Impresora 3D Neo</h3>
+          <ul class="spec-list">
+            <li>Volumen de impresion 220 x 220 x 250</li>
+            <li>Cama caliente y nivelacion automatica</li>
+            <li>Compatible con PLA, PETG y TPU</li>
+          </ul>
+          <p class="price"></p>
+          <button class="add-to-cart" type="button">Agregar al carrito</button>
+        </div>
+      </article>
+    </section>
   </main>
 
   <section class="checkout-layout">
@@ -88,7 +299,7 @@
       <form id="payment-form" class="payment-form" novalidate>
         <label class="field">
           <span>Nombre del cliente</span>
-          <input id="customer-name" name="customerName" type="text" placeholder="Nombre completo" required>
+          <input id="customer-name" name="customerName" type="text" inputmode="text" autocomplete="name" pattern="[A-Za-z\u00C0-\u024F' -]+" title="Solo letras y espacios" placeholder="Nombre completo" required>
         </label>
 
         <label class="field">
@@ -103,7 +314,7 @@
 
         <label class="field">
           <span>Monto entregado</span>
-          <input id="amount-paid" name="amountPaid" type="number" min="0" step="0.01" placeholder="0.00" required>
+          <input id="amount-paid" name="amountPaid" type="text" inputmode="decimal" pattern="[0-9]+([.][0-9]{1,2})?" title="Solo numeros" placeholder="0.00" required>
         </label>
 
         <label class="field method-only method-card">
@@ -137,9 +348,10 @@
   </section>
 
   <footer class="site-footer">
-    <p>(c) 2026 Tienda Informatica</p>
+    <p>(c) 2026 TechZone. Innovacion sin limites para tu setup.</p>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   <script src="script.js"></script>
 </body>
